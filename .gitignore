@@ -1,0 +1,25 @@
+# Python & testing artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+
+# Local agent / skill tooling & exploration drafts
+.oil-ui/
+.agent/
+.agents/
+skills-lock.json
+agent.md
+design-system/
